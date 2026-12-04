@@ -58,4 +58,15 @@ SQL (Structured Query Language) is a programming language used to store, manage,
 -----Performing calculations using aggregate functions.
 ----Combining multiple tables using JOIN.
 -----Analyzing data using SQL.
+**DDL (Data Definition Language): CREATE, ALTER, DROP, TRUNCATE
+**DML (Data Manipulation Language): INSERT, UPDATE, DELETE
+**DQL (Data Query Language): SELECT
+**DCL (Data Control Language): GRANT, REVOKE
+**TCL (Transaction Control Language): COMMIT, ROLLBACK, SAVEPOINT
+---Logical Thinking
+---Problem Solving
+--Database Management
+--Data Manipulation
+--Data Analysis
+--Query Writing
 
