@@ -105,7 +105,7 @@ SELECT Name, Salary,
     END AS SalaryCategory
 FROM Employees;
 
-
+video link --https://drive.google.com/file/d/1H4TE0vPUxNbd40F2IrWb1zGhhNOhcaKD/view?usp=sharing
 
 
 
